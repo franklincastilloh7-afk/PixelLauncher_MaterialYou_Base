@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="md_theme_dark_primary">#8AD6B6</color>
+    <color name="md_theme_dark_onPrimary">#003828</color>
+    <color name="md_theme_dark_primaryContainer">#00513B</color>
+    <color name="md_theme_dark_onPrimaryContainer">#A5F2D2</color>
+    <color name="md_theme_dark_secondary">#B3CCBE</color>
+    <color name="md_theme_dark_onSecondary">#1E352B</color>
+    <color name="md_theme_dark_secondaryContainer">#354B41</color>
+    <color name="md_theme_dark_onSecondaryContainer">#CEE9DA</color>
+    <color name="md_theme_dark_surface">#0F1512</color>
+    <color name="md_theme_dark_onSurface">#DFE4DF</color>
+    <color name="md_theme_dark_surfaceContainer">#1B211E</color>
+    <color name="md_theme_dark_surfaceContainerHigh">#252B28</color>
+
+    <color name="launcher_drawer_bg">@color/md_theme_dark_surface</color>
+    <color name="launcher_folder_bg">@color/md_theme_dark_surfaceContainerHigh</color>
+    <color name="launcher_search_pill_bg">@color/md_theme_dark_surfaceContainer</color>
+    <color name="launcher_accent">@color/md_theme_dark_primary</color>
+    <color name="launcher_text_primary">@color/md_theme_dark_onSurface</color>
+</resources>

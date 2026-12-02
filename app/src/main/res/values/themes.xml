@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tema Principal Transparente para mostrar el Wallpaper del sistema -->
+    <style name="Theme.PixelLauncher.MaterialYou" parent="Theme.Material3.DynamicColors.DayNight.NoActionBar">
+        <item name="android:windowShowWallpaper">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:colorBackgroundCacheHint">@null</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:enforceStatusBarContrast">false</item>
+        <item name="android:enforceNavigationBarContrast">false</item>
+
+        <!-- Formas Material 3 estilo Pixel -->
+        <item name="shapeAppearanceSmallComponent">@style/ShapeAppearance.Pixel.Small</item>
+        <item name="shapeAppearanceMediumComponent">@style/ShapeAppearance.Pixel.Medium</item>
+        <item name="shapeAppearanceLargeComponent">@style/ShapeAppearance.Pixel.Large</item>
+    </style>
+
+    <style name="ShapeAppearance.Pixel.Small" parent="ShapeAppearance.Material3.SmallComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">16dp</item>
+    </style>
+
+    <style name="ShapeAppearance.Pixel.Medium" parent="ShapeAppearance.Material3.MediumComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">24dp</item>
+    </style>
+
+    <style name="ShapeAppearance.Pixel.Large" parent="ShapeAppearance.Material3.LargeComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">28dp</item>
+    </style>
+</resources>
