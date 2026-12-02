@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <dimen name="pixel_folder_corner_radius">28dp</dimen>
-    <dimen name="pixel_widget_corner_radius">28dp</dimen>
-    <dimen name="pixel_search_pill_radius">28dp</dimen>
-    <dimen name="pixel_search_pill_height">52dp</dimen>
-    <dimen name="pixel_dock_bottom_margin">16dp</dimen>
-    <dimen name="pixel_icon_size">56dp</dimen>
-</resources>
