@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Paleta base Material 3 (Fallback si el dispositivo no soporta Monet) -->
+    <color name="md_theme_light_primary">#1B6B51</color>
+    <color name="md_theme_light_onPrimary">#FFFFFF</color>
+    <color name="md_theme_light_primaryContainer">#A5F2D2</color>
+    <color name="md_theme_light_onPrimaryContainer">#002116</color>
+    <color name="md_theme_light_secondary">#4C6358</color>
+    <color name="md_theme_light_onSecondary">#FFFFFF</color>
+    <color name="md_theme_light_secondaryContainer">#CEE9DA</color>
+    <color name="md_theme_light_onSecondaryContainer">#092017</color>
+    <color name="md_theme_light_surface">#F5FBF6</color>
+    <color name="md_theme_light_onSurface">#171D1A</color>
+    <color name="md_theme_light_surfaceContainer">#E9EFEA</color>
+    <color name="md_theme_light_surfaceContainerHigh">#E3EAE4</color>
+
+    <!-- Tokens específicos del Launcher -->
+    <color name="launcher_drawer_bg">@color/md_theme_light_surface</color>
+    <color name="launcher_folder_bg">@color/md_theme_light_surfaceContainerHigh</color>
+    <color name="launcher_search_pill_bg">@color/md_theme_light_surfaceContainer</color>
+    <color name="launcher_accent">@color/md_theme_light_primary</color>
+    <color name="launcher_text_primary">@color/md_theme_light_onSurface</color>
+</resources>
